@@ -1,0 +1,6 @@
+booking_id,seats_available,day_type,booking_time,meal_selected,confirmed
+B001,15,Weekday,Early,Yes,Yes
+B002,3,Weekend,Late,Yes,No
+B003,8,Weekend,Early,No,Yes
+B004,1,Weekday,Late,No,No
+B005,10,Weekday,Early,Yes,Yes
